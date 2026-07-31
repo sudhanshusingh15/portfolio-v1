@@ -16,3 +16,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# local agent instructions + settings (never ship)
+CLAUDE.md
+AGENTS.md
+.claude/
