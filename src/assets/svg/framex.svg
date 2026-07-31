@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" viewBox="0 0 2588 2167">
+  <g clip-path="url(#a)">
+    <path fill="#000" d="M0 0h2588v2167H0z"/>
+    <g filter="url(#b)">
+      <ellipse cx="655.33" cy="646.474" fill="#0019FF" rx="439.712" ry="423.006" transform="rotate(-.32 655.33 646.474)"/>
+    </g>
+    <g filter="url(#c)">
+      <ellipse cx="233.258" cy="262.973" fill="#F90000" rx="435.383" ry="423.006" transform="rotate(-.32 233.258 262.973)"/>
+    </g>
+    <g filter="url(#d)">
+      <ellipse cx="649.073" cy="301.093" fill="#FF00E6" rx="435.383" ry="423.005" transform="rotate(-.32 649.073 301.093)"/>
+    </g>
+    <g filter="url(#e)">
+      <ellipse cx="1990.14" cy="1473.44" fill="#0019FF" rx="439.712" ry="404.408" transform="rotate(179.624 1990.14 1473.44)"/>
+    </g>
+    <g filter="url(#f)">
+      <ellipse cx="2412.48" cy="1839.56" fill="#F90000" rx="435.383" ry="404.408" transform="rotate(179.624 2412.48 1839.56)"/>
+    </g>
+    <g filter="url(#g)">
+      <ellipse cx="1996.64" cy="1803.63" fill="#FF00E6" rx="435.383" ry="404.408" transform="rotate(179.624 1996.64 1803.63)"/>
+    </g>
+    <path fill="url(#h)" fill-opacity=".1" d="M2588 2167h2573.05v2165.15H2588z" transform="rotate(-180 2588 2167)"/>
+    <g filter="url(#i)" style="mix-blend-mode:color-burn">
+      <path fill="#DCE4E7" d="M2588 2167H14.95V0H2588z"/>
+    </g>
+  </g>
+  <defs>
+    <filter id="b" width="2079.42" height="2046.01" x="-384.382" y="-376.533" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_227_495" stdDeviation="300"/>
+    </filter>
+    <filter id="c" width="2070.76" height="2046.01" x="-802.124" y="-760.034" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_227_495" stdDeviation="300"/>
+    </filter>
+    <filter id="d" width="2070.77" height="2046.01" x="-386.309" y="-721.914" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_227_495" stdDeviation="300"/>
+    </filter>
+    <filter id="e" width="2079.42" height="2008.82" x="950.433" y="469.03" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_227_495" stdDeviation="300"/>
+    </filter>
+    <filter id="f" width="2070.76" height="2008.82" x="1377.1" y="835.151" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_227_495" stdDeviation="300"/>
+    </filter>
+    <filter id="g" width="2070.76" height="2008.82" x="961.259" y="799.22" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_227_495" stdDeviation="300"/>
+    </filter>
+    <filter id="i" width="2653.05" height="2247" x="-25.0527" y="-40" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feGaussianBlur in="BackgroundImageFix" stdDeviation="20"/>
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_227_495"/>
+      <feBlend in="SourceGraphic" in2="effect1_backgroundBlur_227_495" result="shape"/>
+    </filter>
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h2588v2167H0z"/>
+    </clipPath>
+    <pattern id="h" width=".0520782" height=".0618896" patternContentUnits="objectBoundingBox">
+      <use xlink:href="#j" transform="scale(.00024 .00028)"/>
+    </pattern>
+  </defs>
+</svg>
