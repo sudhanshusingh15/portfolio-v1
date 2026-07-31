@@ -51,5 +51,11 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "@vercel/analytics/react": "<rootDir>/src/__mocks__/vercelAnalytics.js",
+      "@vercel/speed-insights/react": "<rootDir>/src/__mocks__/vercelSpeedInsights.js"
+    }
   }
 }
